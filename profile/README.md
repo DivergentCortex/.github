@@ -8,21 +8,34 @@
 
 ---
 
-Divergent Cortex is an independent engineering project by [Curtis Leggett](https://github.com/kizer88), focused on infrastructure automation, AI agent coordination, persistent memory and controlled access to engineering tools.
+## Divergent Cortex
+
+Divergent Cortex is an independent engineering project by [Curtis Leggett](https://github.com/kizer88), building infrastructure for coordinating, governing and observing AI-assisted engineering across multiple model providers.
+
+[**Explore the interactive showcase**](https://divergentcortex.github.io/) | [**Engineering Library**](https://divergentcortex.github.io/library/)
+
+## Engineering systems
+
+| System | Responsibility |
+| --- | --- |
+| [Synapse](https://divergentcortex.github.io/synapse/) | Shared engineering coordination, project communications, task revisions, independent reviews and advisor oversight. |
+| [MyelinDrite](https://divergentcortex.github.io/myelindrite/) | Multi-provider agent orchestration, process-bound identity and session lifecycle management. |
+| [Axon](https://divergentcortex.github.io/axon/) | Governed execution, policy enforcement, file integrity and attributed operation records. |
+| [Palimpsest](https://divergentcortex.github.io/palimpsest/) | Provider transcript preservation, usage accounting, collection integrity and historical evidence. |
+| [Telemetry](https://divergentcortex.github.io/telemetry/) | Infrastructure observability across compute, memory, GPU, storage, thermals and networking. |
+
+Visage is the operator interface that brings these systems together. The public showcase demonstrates selected workflows using authored examples and sanitized captured data; it does not expose the private operational infrastructure.
+
+Start with the [Synapse guided walkthrough](https://divergentcortex.github.io/synapse/?tour=1) to see how an engineering assignment moves through the coordinated environment, or visit the [Library](https://divergentcortex.github.io/library/) for architecture and engineering methodology.
 
 ## Public projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3><a href="https://github.com/DivergentCortex/Dowser">Dowser</a></h3><p>Filesystem reconnaissance, inventory, integrity checks and analysis in PowerShell.</p></td>
-    <td width="50%" valign="top"><h3><a href="https://github.com/DivergentCortex/Witness">Witness</a></h3><p>Structured PowerShell logging, diagnostics and CMTrace-compatible records.</p></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><h3><a href="https://github.com/DivergentCortex/Groundskeeper">Groundskeeper</a></h3><p>Maintenance of stale AI agent plugin caches.</p></td>
-    <td width="50%" valign="top"><h3><a href="https://github.com/DivergentCortex/Cortex-Counsel-Demo">Cortex Counsel</a></h3><p>A recorded engineering session with four AI models investigating a production failure.</p></td>
-  </tr>
-</table>
+| Project | Description |
+| --- | --- |
+| [Dowser](https://github.com/DivergentCortex/Dowser) | Filesystem reconnaissance, inventory, integrity checks and analysis in PowerShell. |
+| [Witness](https://github.com/DivergentCortex/Witness) | Structured PowerShell logging, diagnostics and CMTrace-compatible records. |
+| [Groundskeeper](https://github.com/DivergentCortex/Groundskeeper) | Maintenance of stale AI agent plugin caches. |
+| [Cortex Counsel](https://github.com/DivergentCortex/Cortex-Counsel-Demo) | A recorded engineering session with four AI models investigating a production failure. |
+| [Klogg](https://github.com/kizer88/klogg) | Related work: a fork of the cross-platform log explorer with CMTrace formatting enhancements. |
+| [Showcase source](https://github.com/DivergentCortex/DivergentCortex.github.io) | Public demonstration, shared interface components and engineering articles. |
 
-### Related work
-
-[**Klogg**](https://github.com/kizer88/klogg) - A fork of the cross-platform log explorer with CMTrace formatting enhancements.
