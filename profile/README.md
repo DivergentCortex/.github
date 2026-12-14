@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://divergentcortex.github.io/"><img src="divergent-cortex-master-00-700px.png" alt="Divergent Cortex" width="420"></a>
+  <a href="https://divergentcortex.github.io/"><img src="https://github.com/user-attachments/assets/22ee7985-48b1-448a-964e-3b1f6376ca41" alt="Divergent Cortex" width="460"></a>
 </p>
 
 <p align="center"><em>Experimenting at the threshold of discovery.</em></p>
