@@ -61,7 +61,7 @@ AI infrastructure monitoring: CPU, GPU and VRAM, thermals, processes and network
 
 <p align="center"><sub>Demos use authored examples and sanitized captured data. They do not expose the private operational infrastructure.</sub></p>
 
-## Public projects
+## Projects
 
 | Project | Description |
 | --- | --- |
@@ -70,4 +70,4 @@ AI infrastructure monitoring: CPU, GPU and VRAM, thermals, processes and network
 | [Groundskeeper](https://github.com/DivergentCortex/Groundskeeper) | Maintenance of stale AI agent plugin caches. |
 | [Cortex Counsel](https://github.com/DivergentCortex/Cortex-Counsel-Demo) | A recorded engineering session with four AI models investigating a production failure. |
 | [Klogg](https://github.com/kizer88/klogg) | Related work: a fork of the cross-platform log explorer with CMTrace formatting enhancements. |
-| [Showcase source](https://github.com/DivergentCortex/DivergentCortex.github.io) | Public demonstration, shared interface components and engineering articles. |
+| [Showcase source](https://github.com/DivergentCortex/DivergentCortex.github.io) | The demonstration site, shared interface components and engineering articles. |
