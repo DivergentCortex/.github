@@ -32,8 +32,6 @@
 
 ## See it running
 
-<p>Every system has a live interactive demo. No install, no sign-in. Click a screenshot.</p>
-
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
