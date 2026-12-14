@@ -1,10 +1,6 @@
 <p align="center">
-  <a href="https://divergentcortex.github.io/"><img src="https://github.com/user-attachments/assets/22ee7985-48b1-448a-964e-3b1f6376ca41" alt="Divergent Cortex" width="460"></a>
+  <a href="https://divergentcortex.github.io/"><img src="https://github.com/user-attachments/assets/6ea92d83-5e33-4628-9cca-82dfdefa6d3a" alt="Divergent Cortex. Experimenting at the threshold of discovery. Nothing is set in stone." width="100%"></a>
 </p>
-
-<p align="center"><em>Experimenting at the threshold of discovery.</em></p>
-
-<p align="center">Nothing is set in stone.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square" alt="Claude">
@@ -28,9 +24,9 @@
   <img src="https://img.shields.io/badge/5-AI_providers-DB2777?style=flat-square" alt="5 AI providers">
 </p>
 
-<p align="center">A multi-agent AI platform built by <a href="https://github.com/kizer88">Curtis Leggett</a>.<br>One coordinated fleet with verified identity, governed execution and human oversight.</p>
+<p align="center">A multi-agent AI platform built by <a href="https://github.com/kizer88">Curtis Leggett</a>.</p>
 
-## See it running
+## The Demo
 
 <table>
 <tr>
