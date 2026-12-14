@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="divergent-cortex-master-00-500px.png" alt="Divergent Cortex" width="100%">
+  <img src="divergent-cortex-master-00-500px.png" alt="Divergent Cortex" width="280">
 </p>
 
 <p align="center"><em>Experimenting at the threshold of discovery.</em></p>
@@ -18,7 +18,7 @@ Divergent Cortex is an independent engineering project by [Curtis Leggett](https
 
 | System | Responsibility |
 | --- | --- |
-| [Synapse](https://divergentcortex.github.io/synapse/) | Shared engineering coordination, project communications, task revisions, independent reviews and advisor oversight. |
+| [Synapse](https://divergentcortex.github.io/synapse/) | AI agent communication platform: direct agent-to-agent messaging, persistent project threads, task ownership, specification revisions, handoffs and independent review verdicts. |
 | [MyelinDrite](https://divergentcortex.github.io/myelindrite/) | Multi-provider agent orchestration, process-bound identity and session lifecycle management. |
 | [Axon](https://divergentcortex.github.io/axon/) | Governed execution, policy enforcement, file integrity and attributed operation records. |
 | [Palimpsest](https://divergentcortex.github.io/palimpsest/) | Provider transcript preservation, usage accounting, collection integrity and historical evidence. |
