@@ -2,7 +2,9 @@
   <a href="https://divergentcortex.github.io/"><img src="divergent-cortex-master-00-700px.png" alt="Divergent Cortex" width="420"></a>
 </p>
 
-<h1 align="center">Coordinate teams of AI agents</h1>
+<p align="center"><em>Experimenting at the threshold of discovery.</em></p>
+
+<p align="center">Nothing is set in stone.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square" alt="Claude">
@@ -80,5 +82,3 @@ Follow an overnight security investigation through the fleet, step by step.<br><
 | [Cortex Counsel](https://github.com/DivergentCortex/Cortex-Counsel-Demo) | A recorded engineering session with four AI models investigating a production failure. |
 | [Klogg](https://github.com/kizer88/klogg) | Related work: a fork of the cross-platform log explorer with CMTrace formatting enhancements. |
 | [Showcase source](https://github.com/DivergentCortex/DivergentCortex.github.io) | Public demonstration, shared interface components and engineering articles. |
-
-<p align="center"><em>Experimenting at the threshold of discovery. Nothing is set in stone.</em></p>
