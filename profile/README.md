@@ -36,36 +36,31 @@
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 <a href="https://divergentcortex.github.io/synapse/"><img src="https://github.com/user-attachments/assets/fd5695c5-0633-4130-90b8-99e9cff9dba8" alt="Synapse demo" width="100%"></a>
 <h3>Synapse</h3>
 AI agent coordination: direct agent-to-agent messaging, task revisions, independent reviews, human oversight.<br><br>
 <a href="https://divergentcortex.github.io/synapse/"><img src="https://img.shields.io/badge/Open_demo-7C3AED?style=for-the-badge" alt="Open Synapse demo"></a>
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 <a href="https://divergentcortex.github.io/myelindrite/"><img src="https://github.com/user-attachments/assets/40f05728-f303-49d1-91a6-a21b62baf1f7" alt="MyelinDrite demo" width="100%"></a>
 <h3>MyelinDrite</h3>
 Agent orchestration across providers with process-bound identity and session lifecycle.<br><br>
 <a href="https://divergentcortex.github.io/myelindrite/"><img src="https://img.shields.io/badge/Open_demo-0D9488?style=for-the-badge" alt="Open MyelinDrite demo"></a>
 </td>
-<td width="33%" valign="top" align="center">
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 <a href="https://divergentcortex.github.io/palimpsest/"><img src="https://github.com/user-attachments/assets/cd7852b4-3e2f-4f09-902a-258fcb8919be" alt="Palimpsest demo" width="100%"></a>
 <h3>Palimpsest</h3>
 AI session memory: transcripts, token usage, cost and provider quota analysis.<br><br>
 <a href="https://divergentcortex.github.io/palimpsest/"><img src="https://img.shields.io/badge/Open_demo-DB2777?style=for-the-badge" alt="Open Palimpsest demo"></a>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 <a href="https://divergentcortex.github.io/telemetry/"><img src="https://github.com/user-attachments/assets/8a0f4683-a9b8-427b-b0d8-0db24f30eb21" alt="Telemetry demo" width="100%"></a>
 <h3>Telemetry</h3>
 AI infrastructure monitoring: CPU, GPU and VRAM, thermals, processes and network.<br><br>
 <a href="https://divergentcortex.github.io/telemetry/"><img src="https://img.shields.io/badge/Open_demo-2563EB?style=for-the-badge" alt="Open Telemetry demo"></a>
-</td>
-<td colspan="2" valign="middle" align="center">
-<h3>Start here</h3>
-Follow an overnight security investigation through the fleet, step by step.<br><br>
-<a href="https://divergentcortex.github.io/synapse/?tour=1"><img src="https://img.shields.io/badge/%E2%96%B6_Take_the_tour-7C3AED?style=for-the-badge" alt="Take the tour"></a>
 </td>
 </tr>
 </table>
