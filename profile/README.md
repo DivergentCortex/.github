@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://divergentcortex.github.io/"><img src="https://github.com/user-attachments/assets/6ea92d83-5e33-4628-9cca-82dfdefa6d3a" alt="Divergent Cortex. Experimenting at the threshold of discovery. Nothing is set in stone." width="100%"></a>
+  <a href="https://divergentcortex.github.io/"><img src="https://github.com/user-attachments/assets/476b6ed5-799b-41b4-93c0-4459794c7cfc" alt="Divergent Cortex. Experimenting at the threshold of discovery. Nothing is set in stone." width="100%"></a>
 </p>
 
 <p align="center">
