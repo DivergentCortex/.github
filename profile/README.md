@@ -63,11 +63,11 @@ AI infrastructure monitoring: CPU, GPU and VRAM, thermals, processes and network
 
 ## Projects
 
-| Project | Description |
-| --- | --- |
-| [Dowser](https://github.com/DivergentCortex/Dowser) | Filesystem reconnaissance, inventory, integrity checks and analysis in PowerShell. |
-| [Witness](https://github.com/DivergentCortex/Witness) | Structured PowerShell logging, diagnostics and CMTrace-compatible records. |
-| [Groundskeeper](https://github.com/DivergentCortex/Groundskeeper) | Maintenance of stale AI agent plugin caches. |
-| [Cortex Counsel](https://github.com/DivergentCortex/Cortex-Counsel-Demo) | A recorded engineering session with four AI models investigating a production failure. |
-| [Klogg](https://github.com/kizer88/klogg) | Related work: a fork of the cross-platform log explorer with CMTrace formatting enhancements. |
-| [Showcase source](https://github.com/DivergentCortex/DivergentCortex.github.io) | The demonstration site, shared interface components and engineering articles. |
+| Project | Language | Description |
+| --- | --- | --- |
+| [Dowser](https://github.com/DivergentCortex/Dowser) | <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell"> | Filesystem reconnaissance, inventory, integrity checks and analysis in PowerShell. |
+| [Witness](https://github.com/DivergentCortex/Witness) | <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell"> | Structured PowerShell logging, diagnostics and CMTrace-compatible records. |
+| [Groundskeeper](https://github.com/DivergentCortex/Groundskeeper) | <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell"> | Maintenance of stale AI agent plugin caches. |
+| [Cortex Counsel](https://github.com/DivergentCortex/Cortex-Counsel-Demo) | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square" alt="HTML"> | A recorded engineering session with four AI models investigating a production failure. |
+| [Klogg](https://github.com/kizer88/klogg) | <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square" alt="C++"> | Related work: a fork of the cross-platform log explorer with CMTrace formatting enhancements. |
+| [Showcase source](https://github.com/DivergentCortex/DivergentCortex.github.io) | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript"> | The demonstration site, shared interface components and engineering articles. |
