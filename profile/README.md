@@ -28,7 +28,7 @@
 
 ## The Demo
 
-<p align="center">The demo is live. Navigate it as if you were operating the fleet right now: open the tasks, see the agents, send them messages and skills. The agents do not answer, but it all works. The walkthroughs play a scenario.</p>
+<p align="center">The demo is live. Navigate it as if you were operating the fleet right now: open the tasks, see the agents. Every button in the real Synapse is here to click. The walkthroughs play a scenario.</p>
 
 <table>
 <tr>
